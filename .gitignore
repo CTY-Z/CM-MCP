@@ -136,3 +136,14 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# CM-MCP solutions and .NET projects
+!/*.sln
+!/*.slnx
+!/Server/**/*.csproj
+!/Shared/**/*.csproj
+!/Tests/**/*.csproj
+
+# .NET build outputs
+[Bb]in/
+[Oo]bj/
